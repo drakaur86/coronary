@@ -1,0 +1,8 @@
+C_left = 3.6e-5
+C_right = 2.5e-5
+Pim_scale_left = 1.5
+Pim_scale_right = 0.5
+R_cor = 24 * R_tot
+Murray_law_cor_coef = 2.6
+P=93.33
+Q=80
